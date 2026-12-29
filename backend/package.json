@@ -5,9 +5,9 @@
   "main": "src/server.js",
   "type": "module",
   "scripts": {
-    "dev": "node initiate && nodemon src/server.js",
-    "start": "node initiate && node src/server.js",
-    "build": "node initiate && npx prisma generate && npx prisma db push",
+    "dev": "node init && node initiate && nodemon src/server.js",
+    "start": "node init && node initiate && node src/server.js",
+    "build": "node init && node initiate && npx prisma generate && npx prisma db push",
     "postinstall": "npx prisma generate",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
