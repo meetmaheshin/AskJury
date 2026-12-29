@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node init && cd frontend && npm install && npm run build",
-    "start": "node init && cd frontend && npm start"
+    "build": "node initiate && cd frontend && npm install && npm run build",
+    "start": "node initiate && cd frontend && npm start"
   },
   "workspaces": [
     "backend",

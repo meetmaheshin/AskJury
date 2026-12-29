@@ -7,9 +7,9 @@
     "node": ">=20.0.0"
   },
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && vite build",
-    "start": "node init && serve -s dist -l tcp://0.0.0.0:${PORT:-3000}",
+    "dev": "node initiate && vite",
+    "build": "node initiate && vite build",
+    "start": "node initiate && serve -s dist -l tcp://0.0.0.0:${PORT:-3000}",
     "lint": "eslint .",
     "preview": "vite preview"
   },
